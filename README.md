@@ -43,16 +43,16 @@ Von Hand bleiben: Produkte auswählen, Werbung freigeben, Kundenfragen in Sonder
   Darum zuerst klein starten, Zahlen messen und nur das ausbauen, was sich rechnet.
 - **Vor dem ersten Verkauf nötig:** Gewerbe anmelden, Impressum mit echter Adresse, Rechtstexte prüfen lassen.
 
-## Technik (Vorschlag)
+## Technik (entschieden)
 
-- Entweder **Shopify** (schnell startklar, viele fertige Automatisierungen) oder
-- ein eigener Shop mit **Next.js** (wie das [Copilot Pro Dashboard](https://github.com/diegopagliuca87-lab/copilot-pro-dashboard)), online über Vercel
+- **Shopify**: schnell startklar, Bezahlung eingebaut, fertige Apps leiten Bestellungen automatisch an Lieferanten weiter
+- Eigene Zusatz-Werkzeuge (z. B. Gewinn-Übersicht) bei Bedarf mit Next.js, wie das [Copilot Pro Dashboard](https://github.com/diegopagliuca87-lab/copilot-pro-dashboard)
 
 ## Nächste Schritte
 
 - [x] Richtung festlegen: Online-Shop statt Projektplaner
 - [x] Die 3 besten Ideen festlegen
 - [ ] Lieferanten pro Idee finden und Preise vergleichen
-- [ ] Shop-System wählen (Shopify oder eigener Shop)
+- [x] Shop-System wählen: Shopify
 - [ ] Shop bauen und Testbestellung machen
 - [ ] Rechtliches klären, dann online gehen
