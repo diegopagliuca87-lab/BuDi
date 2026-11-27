@@ -9,9 +9,16 @@ ohne eigenes Lager.
 
 Aus 6 guten Shop-Ideen wurden die 3 besten ausgewählt:
 
-1. *(Idee 1 – noch eintragen)*
-2. *(Idee 2 – noch eintragen)*
-3. *(Idee 3 – noch eintragen)*
+| # | Idee | Beispiel-Produkte | Warum |
+|---|---|---|---|
+| 1 | **Haustier-Zubehör** | Leckerli-Spielzeug, Fellbürsten, Reise-Napf | Halter geben gern Geld für ihr Tier aus, Käufe wiederholen sich, Produkte sind klein und günstig zu versenden |
+| 2 | **Home-Office & Ordnung** | Laptop-Ständer, Kabel-Organizer, Schreibtisch-Lampen | Fester Bedarf, kaum Größen und kaum Rücksendungen, gut über Vorher-Nachher-Videos zu bewerben |
+| 3 | **Fitness & Erholung zu Hause** | Massagepistole, Widerstandsbänder, Faszienrolle | Gute Gewinnspanne, Bedarf das ganze Jahr, stark nach Neujahr |
+
+Bewusst **nicht** gewählt: Kleidung (viele Rücksendungen wegen Größen), Elektronik mit Akku (Versandregeln, Garantie-Ärger)
+und Kosmetik (strenge Vorschriften in der EU).
+
+**Start:** zuerst Idee 1 mit 5 bis 10 Produkten testen, dann die anderen dazunehmen, wenn sich die Zahlen lohnen.
 
 ## Was automatisch laufen soll
 
@@ -44,7 +51,7 @@ Von Hand bleiben: Produkte auswählen, Werbung freigeben, Kundenfragen in Sonder
 ## Nächste Schritte
 
 - [x] Richtung festlegen: Online-Shop statt Projektplaner
-- [ ] Die 3 besten Ideen hier eintragen
+- [x] Die 3 besten Ideen festlegen
 - [ ] Lieferanten pro Idee finden und Preise vergleichen
 - [ ] Shop-System wählen (Shopify oder eigener Shop)
 - [ ] Shop bauen und Testbestellung machen
