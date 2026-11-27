@@ -54,5 +54,7 @@ Von Hand bleiben: Produkte auswählen, Werbung freigeben, Kundenfragen in Sonder
 - [x] Die 3 besten Ideen festlegen
 - [ ] Lieferanten pro Idee finden und Preise vergleichen
 - [x] Shop-System wählen: Shopify
-- [ ] Shop bauen und Testbestellung machen
+- [x] Test-Shop auf Shopify angelegt, 6 Beispiel-Produkte (2 pro Idee)
+- [ ] Shop in eigenem Shopify-Konto speichern
+- [ ] Echte Produktbilder, Lieferanten-App, Testbestellung
 - [ ] Rechtliches klären, dann online gehen
