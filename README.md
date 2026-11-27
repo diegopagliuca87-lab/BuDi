@@ -18,6 +18,8 @@ Aus 6 guten Shop-Ideen wurden die 3 besten ausgewählt:
 Bewusst **nicht** gewählt: Kleidung (viele Rücksendungen wegen Größen), Elektronik mit Akku (Versandregeln, Garantie-Ärger)
 und Kosmetik (strenge Vorschriften in der EU).
 
+**Neu:** 10 weitere Ideen wurden verglichen, siehe [IDEEN.md](IDEEN.md). Favorit dort: personalisierte Haustier-Geschenke.
+
 **Start:** zuerst Idee 1 mit 5 bis 10 Produkten testen, dann die anderen dazunehmen, wenn sich die Zahlen lohnen.
 
 ## Was automatisch laufen soll
