@@ -1,0 +1,1 @@
+const fs=require('fs');for(let d of ['.openai','server'])fs.mkdirSync('dist/'+d,{recursive:true});fs.copyFileSync('.openai/hosting.json','dist/.openai/hosting.json');fs.copyFileSync('worker/index.js','dist/server/index.js')

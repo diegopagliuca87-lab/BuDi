@@ -1,0 +1,103 @@
+{
+  "rules": [
+    {
+      "id": "v12-check-1",
+      "languages": [
+        "javascript"
+      ],
+      "pattern": "$X.innerHTML = $Y",
+      "message": "Review $X.innerHTML = $Y",
+      "severity": "WARNING"
+    },
+    {
+      "id": "v12-check-2",
+      "languages": [
+        "javascript"
+      ],
+      "pattern": "eval(...)",
+      "message": "Review eval(...)",
+      "severity": "WARNING"
+    },
+    {
+      "id": "v12-check-3",
+      "languages": [
+        "javascript"
+      ],
+      "pattern": "$X.outerHTML = $Y",
+      "message": "Review $X.outerHTML = $Y",
+      "severity": "WARNING"
+    },
+    {
+      "id": "v12-check-4",
+      "languages": [
+        "javascript"
+      ],
+      "pattern": "document.write(...)",
+      "message": "Review document.write(...)",
+      "severity": "WARNING"
+    },
+    {
+      "id": "v12-check-5",
+      "languages": [
+        "javascript"
+      ],
+      "pattern": "document.writeln(...)",
+      "message": "Review document.writeln(...)",
+      "severity": "WARNING"
+    },
+    {
+      "id": "v12-check-6",
+      "languages": [
+        "javascript"
+      ],
+      "pattern": "$X.insertAdjacentHTML(...)",
+      "message": "Review $X.insertAdjacentHTML(...)",
+      "severity": "WARNING"
+    },
+    {
+      "id": "v12-check-7",
+      "languages": [
+        "javascript"
+      ],
+      "pattern": "new Function(...)",
+      "message": "Review new Function(...)",
+      "severity": "WARNING"
+    },
+    {
+      "id": "v12-check-8",
+      "languages": [
+        "javascript"
+      ],
+      "pattern": "new WebSocket(\"ws://\" + $X)",
+      "message": "Review new WebSocket(\"ws://\" + $X)",
+      "severity": "WARNING"
+    },
+    {
+      "id": "v12-check-9",
+      "languages": [
+        "javascript"
+      ],
+      "pattern": "localStorage.setItem(\"password\", $X)",
+      "message": "Review localStorage.setItem(\"password\", $X)",
+      "severity": "WARNING"
+    },
+    {
+      "id": "v12-check-10",
+      "languages": [
+        "javascript"
+      ],
+      "pattern": "sessionStorage.setItem(\"password\", $X)",
+      "message": "Review sessionStorage.setItem(\"password\", $X)",
+      "severity": "WARNING"
+    },
+    {
+      "id": "v12-check-11",
+      "languages": [
+        "javascript"
+      ],
+      "pattern": "window.postMessage($DATA, \"*\")",
+      "message": "Review window.postMessage($DATA, \"*\")",
+      "severity": "WARNING"
+    }
+  ]
+}

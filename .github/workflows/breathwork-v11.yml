@@ -1,8 +1,8 @@
-name: V11 isolated audit
+name: V12 isolated audit
 on:
   push:
     branches: ['audit/breathwork-v11-f8f9e71']
-    paths: ['v11/**', '.github/workflows/breathwork-v11.yml']
+    paths: ['v12/**', '.github/workflows/breathwork-v11.yml']
 permissions:
   contents: read
 jobs:
@@ -13,9 +13,9 @@ jobs:
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
-          sparse-checkout: v11
+          sparse-checkout: v12
       - name: Semgrep and Trivy
-        working-directory: v11
+        working-directory: v12
         run: |
           set -u
           sha256sum -c SHA256SUMS
@@ -26,6 +26,6 @@ jobs:
           echo "RESULT Semgrep=$s Trivy=$t"
           jq -c '{version,paths,errors:[.errors[]|{type,path}],results:[.results[]|{check_id,path,start}]}' semgrep.json
           jq -c '{SchemaVersion,CreatedAt,ArtifactType,Results:[.Results[]?|{Target,Class,Type,Secrets:[.Secrets[]?|{RuleID,StartLine}],Vulnerabilities:[.Vulnerabilities[]?|{VulnerabilityID,PkgName,Severity}]}]}' trivy.json
-          jq -e '(.paths.scanned|length)>=4 and (.errors|length)==0' semgrep.json
+          jq -e '(.paths.scanned|length)>=6 and (.errors|length)==0' semgrep.json
           jq -e '.SchemaVersion>0' trivy.json
           test "$s" = 0 && test "$t" = 0
