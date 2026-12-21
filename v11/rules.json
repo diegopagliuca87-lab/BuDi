@@ -1,0 +1,1 @@
+{"rules":[{"id":"html-sink","languages":["javascript"],"severity":"WARNING","message":"Review usage","pattern":"$X.innerHTML = $Y"},{"id":"dynamic-code","languages":["javascript"],"severity":"WARNING","message":"Review usage","pattern":"eval(...)"}]}
