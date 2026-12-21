@@ -1,0 +1,31 @@
+name: V11 isolated audit
+on:
+  push:
+    branches: ['audit/breathwork-v11-f8f9e71']
+    paths: ['v11/**']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: v11
+      - name: Semgrep and Trivy
+        working-directory: v11
+        run: |
+          set -u
+          sha256sum -c SHA256SUMS
+          s=0
+          docker run --rm --network none -v "$PWD/src:/scan:ro" -v "$PWD/rules.json:/rules.json:ro" -w /scan --entrypoint semgrep semgrep/semgrep@sha256:7addb2e70ff1a67e571b3b5ace219c6148b3cb0ba533008a6e1cf5d6ef164402 scan --metrics=off --disable-version-check --config /rules.json --error --json . > semgrep.json || s=$?
+          t=0
+          docker run --rm -v "$PWD/src:/scan:ro" aquasec/trivy@sha256:6c905f47039ccead7e05e9c452b9a880e02d5a410d7eb6b70fa71fd9f7f54a36 fs --scanners vuln,secret --exit-code 1 --format json /scan > trivy.json || t=$?
+          echo "RESULT Semgrep=$s Trivy=$t"
+          jq -c '{version,paths,errors:[.errors[]|{type,path}],results:[.results[]|{check_id,path,start}]}' semgrep.json
+          jq -c '{SchemaVersion,CreatedAt,ArtifactType,Results:[.Results[]?|{Target,Class,Type,Secrets:[.Secrets[]?|{RuleID,StartLine}],Vulnerabilities:[.Vulnerabilities[]?|{VulnerabilityID,PkgName,Severity}]}]}' trivy.json
+          jq -e '(.paths.scanned|length)>=4 and (.errors|length)==0' semgrep.json
+          jq -e '.SchemaVersion>0' trivy.json
+          test "$s" = 0 && test "$t" = 0
