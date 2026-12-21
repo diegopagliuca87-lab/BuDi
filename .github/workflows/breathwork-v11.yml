@@ -2,7 +2,7 @@ name: V11 isolated audit
 on:
   push:
     branches: ['audit/breathwork-v11-f8f9e71']
-    paths: ['v11/**']
+    paths: ['v11/**', '.github/workflows/breathwork-v11.yml']
 permissions:
   contents: read
 jobs:
@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           persist-credentials: false
           sparse-checkout: v11
